@@ -7,4 +7,6 @@ Algumas idéias:
 6. Inimigos [médio/difícil]
 7. Condição de vitória [médio]
 8. Fases [médio]
+9. Adicionar áudio referentes a algumas ações (quando morre, quando vence, quando coleta algo, etc...) 
+
 
