@@ -1,1 +1,12 @@
-Welcome to the sw2-01-22-phaser3 wiki!
+O que temos no projeto hoje.
+
+Player (andar e pular)
+Criação de mapa com o Tiled
+Coletar moedas
+[Tutorial](https://gamedevacademy.org/how-to-make-a-mario-style-platformer-with-phaser-3/?a=13)
+
+--------------------------
+Dependendo do número de fases, ter uma escolha de fases ou sequência de fases.
+Inimigos?
+Condição de vitória (fim de fase) - idéias: chegar no fim ou coletar todas as moedas
+Condição de derrota (vida, reload, checkpoint)
