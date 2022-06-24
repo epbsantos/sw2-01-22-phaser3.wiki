@@ -18,4 +18,5 @@ Exemplo de mario-like <br>
 Banco de assets (conteúdos) <br>
 [kenney.nl](https://kenney.nl/assets?q=2d)
 <br>
-[itch.io/game-assets/free](https://itch.io/game-assets/free)
+[itch.io/game-assets/free](https://itch.io/game-assets/free)<br>
+[https://www.mapeditor.org/
