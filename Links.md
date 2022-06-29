@@ -1,3 +1,7 @@
+Bom Tutorial de phaser3 [EN] <br>
+[https://digitherium.com/blog/category/phaser/](https://digitherium.com/blog/category/phaser/)
+
+
 Tela cheia - phaser3 <br>
 [https://phaser.io/examples/v3/view/scalemanager/full-screen-game](https://phaser.io/examples/v3/view/scalemanager/full-screen-game)
 
