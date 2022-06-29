@@ -1,9 +1,9 @@
 O que temos no projeto hoje.
 
-Player (andar e pular)
- - Pulo de 2 quadrados (está em 1 e pula mais 1)
-Criação de mapa com o Tiled
-Coletar moedas
+Player (andar e pular) <br>
+ - Pulo de 2 quadrados (está em 1 e pula mais 1) <br>
+Criação de mapa com o Tiled <br>
+Coletar moedas <br>
 
 [Tutorial](https://gamedevacademy.org/how-to-make-a-mario-style-platformer-with-phaser-3/?a=13)
 
